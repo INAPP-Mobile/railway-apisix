@@ -4,6 +4,10 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/apisix-1)
 
+![Apache APISIX screenshot](assets/screenshot.png)
+
+*Screenshot from the upstream Apache APISIX project.*
+
 [![GitHub Repo](https://img.shields.io/badge/GitHub-INAPP--Mobile%2Frailway--apisix-181717?style=flat-square&logo=github)](https://github.com/INAPP-Mobile/railway-apisix)
 [![APISIX](https://img.shields.io/badge/APISIX-Apache-2.0-blue?style=flat-square)](https://github.com/apache/apisix)
 [![License](https://img.shields.io/badge/License-Apache%202.0-green?style=flat-square)](https://github.com/apache/apisix/blob/master/LICENSE)
